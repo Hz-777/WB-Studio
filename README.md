@@ -20,13 +20,15 @@ Western Blot 条带定量分析工具（macOS / Windows）
 
 | 平台 | 文件 |
 |---|---|
-| macOS（M1/M2/M3 芯片） | WB Studio-Mac-arm64.zip |
-| macOS（Intel） | WB Studio-Mac-x64.zip |
+| macOS（M1/M2/M3 芯片） | WB Studio-Mac-arm64.dmg（双击打开，拖入 Applications） |
+| macOS（Intel） | WB Studio-Mac-x64.dmg |
 | Windows | WB Studio Setup 0.4.3.exe |
 
 > 国内下载慢的话，复制下载链接，把 `github.com` 换成 `ghproxy.com/https://github.com` 再访问。
 >
-> Windows 安装后如果提示「未知发布者」，点「更多信息 → 仍要运行」即可（软件未签名，属正常现象）。
+> macOS：首次打开提示「无法验证开发者」时，右键点 app → 打开 → 确认即可。
+>
+> Windows：安装后提示「未知发布者」→ 点「更多信息 → 仍要运行」（软件未签名，属正常现象）。
 
 ## 激活
 
